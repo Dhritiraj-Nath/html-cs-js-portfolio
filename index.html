@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhritiraj Nath — Cloud &amp; DevOps Engineer</title>
+  <meta name="description" content="Portfolio of Dhritiraj Nath — Cloud & DevOps Engineer specializing in CI/CD, Kubernetes, GitOps, and Infrastructure as Code.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="#" class="header-name">
+        <span class="header-name-en">Dhritiraj Nath</span>
+        <span class="header-sep" aria-hidden="true">~</span>
+        <span class="header-name-native">ধৃতিৰাজ নাথ</span>
+      </a>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <nav id="main-nav" class="nav-menu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="assets/Dhritiraj_Nath_Resume.pdf" target="_blank" download="Dhritiraj_Nath_Resume.pdf" class="nav-resume-btn">Resume ↓</a>
+      </nav>
+    </div>
+  </header>
+  <div class="nav-backdrop" id="nav-backdrop"></div>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-layout">
+        <div class="hero-content">
+          <h1>Dhritiraj Nath<br><span id="sliding-role" class="sliding-role">Cloud &amp; DevOps Engineer</span></h1>
+          <span class="hero-role">CI/CD · Kubernetes · GitOps · Infrastructure as Code</span>
+          <p class="hero-bio">
+            I build resilient cloud infrastructure and automated delivery pipelines — 
+            containerized environments designed for reproducibility, declarative infrastructure 
+            written in Terraform, and zero-downtime deployments orchestrated through GitOps.
+          </p>
+          <div class="hero-links">
+            <a href="https://github.com/dhritiraj-nath" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/dhritiraj-nath-6b2769319/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://dev.to/dhritiraj_nath_212b175585" target="_blank" rel="noopener">Dev.to</a>
+            <a href="mailto:ndhritiraj3@gmail.com">Email</a>
+            <a href="assets/Dhritiraj_Nath_Resume.pdf" target="_blank" download="Dhritiraj_Nath_Resume.pdf" class="btn-resume">Download Resume ↓</a>
+          </div>
+        </div>
+        <div class="hero-photo-wrapper">
+          <img src="assets/dhritiraj.jpg" alt="Dhritiraj Nath" class="hero-photo" id="hero-photo">
+          <div class="status-line">
+            <span class="status-dot"></span>
+            <span>Open to work</span>
+          </div>
+          <div class="github-activity-pill" id="github-activity">
+            <span class="gh-dot"></span>
+            <span id="gh-activity-text">Loading GitHub activity...</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="reveal">
+      <span class="label">About</span>
+      <h2>Background</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Third-year B.Tech Computer Science &amp; Engineering student at Kaziranga University, 
+            Jorhat, Assam. I specialize in Cloud Infrastructure, CI/CD Automation, and DevOps practices.
+          </p>
+          <p>
+            I work across the full delivery lifecycle — from writing Terraform modules and Kubernetes 
+            manifests to building Jenkins pipelines with SonarQube quality gates and Argo CD GitOps sync. 
+            My goal is always the same: code goes from a git push to a healthy production pod without 
+            manual intervention.
+          </p>
+          <p>
+            Outside of engineering, I contribute technical articles on Dev.to, mentor peers in our 
+            campus Coding Community Club, and teach Mathematics on Preply.
+          </p>
+        </div>
+        <div class="stats-row">
+          <div class="stat-item">
+            <div class="stat-num">8.5</div>
+            <div class="stat-label">CGPA / 10</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">4+</div>
+            <div class="stat-label">Roles</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">AWS</div>
+            <div class="stat-label">Cloud Stack</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">3</div>
+            <div class="stat-label">Production Builds</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="reveal">
+      <span class="label">Skills</span>
+      <h2>Technical Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Cloud &amp; DevOps</h3>
+          <ul class="skill-list">
+            <li>AWS (EC2, S3, Lambda, IAM)</li>
+            <li>Docker &amp; Docker Compose</li>
+            <li>Kubernetes &amp; Helm</li>
+            <li>Terraform</li>
+            <li>Ansible</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>CI/CD &amp; GitOps</h3>
+          <ul class="skill-list">
+            <li>Jenkins Pipelines</li>
+            <li>Argo CD</li>
+            <li>SonarQube</li>
+            <li>Maven &amp; Build Tools</li>
+            <li>Git &amp; GitHub</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Languages &amp; Scripting</h3>
+          <ul class="skill-list">
+            <li>Bash &amp; Shell Scripting</li>
+            <li>Linux Administration</li>
+            <li>Java</li>
+            <li>Cron &amp; Systemd</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="reveal">
+      <span class="label">Experience</span>
+      <h2>Work &amp; Leadership</h2>
+      <div class="experience-list">
+
+        <div class="exp-entry">
+          <div class="exp-date">Present</div>
+          <div class="exp-details">
+            <h3>Mathematics Educator</h3>
+            <div class="exp-company">Preply · Remote</div>
+            <ul class="exp-desc">
+              <li>Teach Mathematics and Advanced Mathematics for Class 9 and 10 students</li>
+              <li>Design customized lesson plans and interactive problem-solving sessions</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-entry">
+          <div class="exp-date">Apr 2026 – Present</div>
+          <div class="exp-details">
+            <h3>Campus Ambassador</h3>
+            <div class="exp-company">Wecncode · Jorhat, Assam</div>
+            <ul class="exp-desc">
+              <li>Lead campus outreach and drive student participation in technical events</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-entry">
+          <div class="exp-date">Mar 2026 – Present</div>
+          <div class="exp-details">
+            <h3>Cloud Market Strategist Intern</h3>
+            <div class="exp-company">Devmonk · Remote</div>
+            <ul class="exp-desc">
+              <li>Drive growth and brand-visibility for a cloud infrastructure startup</li>
+              <li>Produce B2B technical content and market research for cloud audiences</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-entry">
+          <div class="exp-date">Jan 2026 – Present</div>
+          <div class="exp-details">
+            <h3>Project Lead</h3>
+            <div class="exp-company">Coding Community Club · Jorhat, Assam</div>
+            <ul class="exp-desc">
+              <li>Organize technical events, workshops, and hackathons</li>
+              <li>Mentor junior students in DevOps and Cloud Computing</li>
+              <li>Facilitate cross-team knowledge-sharing initiatives</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="reveal">
+      <span class="label">Projects</span>
+      <h2>Selected Work</h2>
+      <div class="projects-list">
+
+        <div class="project-entry">
+          <div>
+            <h3>Spring Boot CI/CD Pipeline</h3>
+            <p class="project-desc">End-to-end continuous delivery from commit to Kubernetes cluster.</p>
+            <ul class="project-bullets">
+              <li>Jenkins workflow automating Maven build and test stages</li>
+              <li>SonarQube static analysis with quality gate enforcement</li>
+              <li>Docker containerization with Java 17 agent</li>
+              <li>Argo CD GitOps sync for auto-updating K8s manifests</li>
+            </ul>
+            <div class="project-tags">
+              <span class="project-tag">Jenkins</span>
+              <span class="project-tag">Docker</span>
+              <span class="project-tag">SonarQube</span>
+              <span class="project-tag">Argo CD</span>
+              <span class="project-tag">Kubernetes</span>
+            </div>
+            <button class="arch-toggle-btn" type="button">
+              <span>📐 Architecture Diagram</span>
+              <span class="toggle-arrow">↓</span>
+            </button>
+            <div class="arch-diagram">
+              <pre class="arch-flow">
+[ Developer Push ] ──► [ GitHub Webhook ]
+                             │
+                             ▼
+                    [ Jenkins Pipeline ]
+                      ├── Maven Test Suite
+                      └── SonarQube Gate (Pass ✓)
+                             │
+                             ▼
+                    [ Docker Build &amp; ECR ]
+                             │
+                             ▼
+                    [ Argo CD GitOps ]
+                             │
+                             ▼
+             [ Kubernetes Cluster (Zero Downtime) ]</pre>
+            </div>
+          </div>
+          <span class="project-num">01</span>
+        </div>
+
+        <div class="project-entry">
+          <div>
+            <h3>Containerized MERN Stack App</h3>
+            <p class="project-desc">Reproducible 3-tier microservice application architecture.</p>
+            <ul class="project-bullets">
+              <li>Orchestrated React, Node.js, and MongoDB with Docker Compose</li>
+              <li>Docker persistent volumes and custom bridge networks</li>
+              <li>Multi-stage Dockerfiles for optimized image sizes</li>
+            </ul>
+            <div class="project-tags">
+              <span class="project-tag">Docker Compose</span>
+              <span class="project-tag">React</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">MongoDB</span>
+            </div>
+            <button class="arch-toggle-btn" type="button">
+              <span>📐 Architecture Diagram</span>
+              <span class="toggle-arrow">↓</span>
+            </button>
+            <div class="arch-diagram">
+              <pre class="arch-flow">
+[ User Browser ]
+       │ (Port 80/443)
+       ▼
+[ React Frontend Container ]
+       │ (Custom Docker Bridge Network)
+       ▼
+[ Node.js / Express API Container ]
+       │ (Internal Connection Pool)
+       ▼
+[ MongoDB Container ] ──► [ Docker Persistent Volume ]</pre>
+            </div>
+          </div>
+          <span class="project-num">02</span>
+        </div>
+
+        <div class="project-entry">
+          <div>
+            <h3>AWS Resource Monitoring Utility</h3>
+            <p class="project-desc">Automated cloud watchdog for tracking resource drift.</p>
+            <ul class="project-bullets">
+              <li>Bash + AWS CLI script monitoring EC2, S3, Lambda, and IAM</li>
+              <li>Scheduled execution via Linux cron jobs</li>
+              <li>Real-time email alerts over SMTP</li>
+            </ul>
+            <div class="project-tags">
+              <span class="project-tag">Bash</span>
+              <span class="project-tag">AWS CLI</span>
+              <span class="project-tag">Cron</span>
+              <span class="project-tag">SMTP</span>
+            </div>
+            <button class="arch-toggle-btn" type="button">
+              <span>📐 Architecture Diagram</span>
+              <span class="toggle-arrow">↓</span>
+            </button>
+            <div class="arch-diagram">
+              <pre class="arch-flow">
+[ Linux Systemd / Cron Scheduler ]
+       │ (Periodic Execution)
+       ▼
+[ Bash Cloud Watchdog Script ]
+       ├── Query AWS EC2 Instances
+       ├── Audit AWS S3 Bucket Access
+       ├── Inspect AWS Lambda Logs
+       └── Detect AWS IAM Drift
+       │
+       ▼
+[ SMTP Mailer Engine ] ──► [ Instant Alert to DevOps Lead ]</pre>
+            </div>
+          </div>
+          <span class="project-num">03</span>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Education -->
+    <section id="education" class="reveal">
+      <span class="label">Education</span>
+      <h2>Credentials</h2>
+      <div class="edu-list">
+        <div class="edu-entry">
+          <div>
+            <div class="edu-name">B.Tech, Computer Science &amp; Engineering</div>
+            <div class="edu-sub">Kaziranga University · Jorhat, Assam · 2024–Present</div>
+          </div>
+          <span class="edu-score">8.5 / 10</span>
+        </div>
+        <div class="edu-entry">
+          <div>
+            <div class="edu-name">12th Higher Secondary (SEBA)</div>
+            <div class="edu-sub">Trinity Junior Science College · Assam</div>
+          </div>
+          <span class="edu-score">7.5 / 10</span>
+        </div>
+        <div class="edu-entry">
+          <div>
+            <div class="edu-name">10th Secondary (SEBA)</div>
+            <div class="edu-sub">Jatiya Vidyalaya · Sipajhar, Assam</div>
+          </div>
+          <span class="edu-score">9.8 / 10</span>
+        </div>
+      </div>
+
+      <div style="margin-top: 40px;">
+        <span class="label">Certifications</span>
+        <ul class="cert-list">
+          <li>
+            <span class="cert-name">Google Cloud — Generative AI</span>
+            <span class="cert-issuer">Google Cloud</span>
+          </li>
+          <li>
+            <span class="cert-name">Deloitte Australia — Data Analytics Job Simulation</span>
+            <span class="cert-issuer">Forage / Deloitte</span>
+          </li>
+          <li>
+            <span class="cert-name">Learn by Doing — Prompt Engineering 101</span>
+            <span class="cert-issuer">Prompt Engineering</span>
+          </li>
+          <li>
+            <span class="cert-name">Open Source Community Orientation</span>
+            <span class="cert-issuer">Open Source</span>
+          </li>
+        </ul>
+      </div>
+
+      <div style="margin-top: 36px;">
+        <span class="label">Leadership &amp; Volunteering</span>
+        <ul class="cert-list">
+          <li>
+            <span class="cert-name">NSS Volunteer, National Service Scheme</span>
+            <span class="cert-issuer">Community Service &amp; Awareness</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="reveal">
+      <span class="label">Contact</span>
+      <h2>Get in Touch</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-label">Email</div>
+          <div class="contact-val"><a href="mailto:ndhritiraj3@gmail.com">ndhritiraj3@gmail.com</a></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Phone</div>
+          <div class="contact-val"><a href="tel:+916001447657">+91 6001447657</a></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">GitHub</div>
+          <div class="contact-val"><a href="https://github.com/dhritiraj-nath" target="_blank" rel="noopener">github.com/dhritiraj-nath</a></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">LinkedIn</div>
+          <div class="contact-val"><a href="https://www.linkedin.com/in/dhritiraj-nath-6b2769319/" target="_blank" rel="noopener">linkedin.com/in/dhritiraj-nath</a></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Portfolio</div>
+          <div class="contact-val"><a href="https://dhritiraj-nath.netlify.app" target="_blank" rel="noopener">dhritiraj-nath.netlify.app</a></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Location</div>
+          <div class="contact-val">Jorhat, Assam, India</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Dhritiraj Nath</p>
+  </footer>
+
+  <!-- Ambient Cursor Spotlight -->
+  <div id="cursor-spotlight"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
